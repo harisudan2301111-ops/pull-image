@@ -1,0 +1,7 @@
+echo "# pull-image" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/harisudan2301111-ops/pull-image.git
+git push -u origin main
